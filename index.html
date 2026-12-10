@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Happy Birthday, Sandyy!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="bg" aria-hidden="true"></div>
+    <div id="fx" aria-hidden="true"></div>
+    <audio id="song" src="assets/vaa-senthalini.mp3" loop preload="auto"></audio>
+
+    <button id="music" aria-label="Play or pause music"><span class="eq"><i></i><i></i><i></i></span><span id="mlabel">Play song</span></button>
+
+    <main id="stage">
+
+        <section class="screen" data-title="Welcome">
+            <p class="script">a little surprise, made just for you</p>
+            <h1 class="big">Happy Birthday,<br>Sandyy!</h1>
+            <p class="sub">Welcome to a tiny world built with love, old memories and a lot of smiles. Ready?</p>
+            <button class="cta" id="open">Open Your Surprise</button>
+        </section>
+
+        <section class="screen" data-title="Her memories">
+            <h2>Meet the Girl Who Lights Up Every Room</h2>
+            <div class="row">
+                <figure class="ph tilt-l" style="--f:0s"><img src="assets/her-1.jpeg" alt="Sandyy"><span class="fb">her-1.jpeg</span>
+                    <figcaption>Effortlessly you.</figcaption>
+                </figure>
+                <figure class="ph up" style="--f:.8s"><img src="assets/her-2.jpeg" alt="Sandyy"><span class="fb">her-2.jpeg</span>
+                    <figcaption>That smile could fix a bad day.</figcaption>
+                </figure>
+                <figure class="ph tilt-r" style="--f:1.6s"><img src="assets/her-3.jpeg" alt="Sandyy"><span class="fb">her-3.jpeg</span>
+                    <figcaption>Confident, kind, unstoppable.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="screen" data-title="Us">
+            <h2>Two Friends, One Story</h2>
+            <p class="script small">it all began 5 yrs ago</p>
+            <div class="grid">
+                <figure class="ph tilt-l" style="--f:0s"><img src="assets/us-1.jpeg" alt="Us"><span class="fb">us-1.jpeg</span>
+                    <figcaption>Best friends for life</figcaption>
+                </figure>
+                <figure class="ph tilt-r" style="--f:.6s"><img src="assets/us-2.jpeg" alt="Us"><span class="fb">us-2.jpeg</span>
+                    <figcaption>Laughing at nothing, again</figcaption>
+                </figure>
+                <figure class="ph tilt-r" style="--f:1.2s"><img src="assets/us-3.jpeg" alt="Us"><span class="fb">us-3.jpeg</span>
+                    <figcaption>Different colleges, same us</figcaption>
+                </figure>
+                <figure class="ph tilt-l" style="--f:1.8s"><img src="assets/us-4.jpeg" alt="Us"><span class="fb">us-4.jpeg</span>
+                    <figcaption>Memories that never get old</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="screen" data-title="Throwback">
+            <h2>Birthday Throwback</h2>
+            <p class="script small">two years ago, one very sweet day</p>
+            <div class="row">
+                <figure class="ph tilt-l polar" style="--f:0s"><img src="assets/her-old-cake.jpeg" alt="Birthday cake"><span class="fb">her-old-cake.jpeg</span>
+                    <figcaption>The cake that started the party</figcaption>
+                </figure>
+                <figure class="ph tilt-r polar" style="--f:1s"><img src="assets/our-birthday-throwback.jpeg" alt="Birthday celebration"><span class="fb">our-birthday-throwback.jpeg</span>
+                    <figcaption>Celebrating you, together</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="screen" data-title="7 Heaven">
+            <h2>7 Heaven – A Little World of Our Own</h2>
+            <div class="row">
+                <figure class="ph tilt-l" style="--f:0s"><img src="assets/7-heaven-1.jpeg" alt="7 Heaven"><span class="fb">7-heaven-1.jpeg</span>
+                    <figcaption>Warning: gang assembled</figcaption>
+                </figure>
+                <figure class="ph up" style="--f:.7s"><img src="assets/7-heaven-2.jpeg" alt="7 Heaven"><span class="fb">7-heaven-2.jpeg</span>
+                    <figcaption>Seven hearts, zero chill</figcaption>
+                </figure>
+                <figure class="ph tilt-r" style="--f:1.4s"><img src="assets/7-heaven-3.jpeg" alt="7 Heaven"><span class="fb">7-heaven-3.jpeg</span>
+                    <figcaption>Our own little heaven</figcaption>
+                </figure>
+            </div>
+            <span class="pop p1">🎈</span><span class="pop p2">✨</span><span class="pop p3">🤍</span><span class="pop p4">⭐</span>
+        </section>
+
+        <section class="screen" data-title="Letter">
+            <h2 id="lt">A Letter, Just for You</h2>
+            <div class="env" id="env">
+                <div class="back"></div>
+                <div class="flap"></div>
+                <div class="front"></div><span class="seal">🤍</span></div>
+            <button class="cta" id="openLetter">Open Your Letter</button>
+            <article class="letter" id="letter">
+                <h3>To my favourite one, who always felt like home... 🤍🧿</h3>
+                <p>Some people enter our lives and become memories, but a few become a beautiful part of our story forever. You are one such person to me, Sandyy.</p>
+                <p>From our 11th-standard days to all the little moments we've shared, every memory has its own special place in my heart. I'm genuinely grateful that life introduced me to someone like you.</p>
+                <p>On your special day, I want you to know how precious you are. Never question your worth, never make yourself feel less, and never stop believing in the beautiful person you are.</p>
+                <p>I wish you a life filled with opportunities that excite you, dreams that come true, people who genuinely value you, and happiness that never runs out. May you always find the courage to chase what you deserve and the confidence to shine
+                    in your own way.</p>
+                <p>No matter how busy life gets or how different our journeys become, some bonds will always remain special. And ours will always be one of my favourite chapters.</p>
+                <p class="sign">Your Beloved friend 🫶</p>
+            </article>
+        </section>
+
+        <section class="screen" data-title="Wish">
+            <h2 id="ct">One Last Surprise, Birthday Girl!</h2>
+            <div class="cake" id="cake">
+                <div class="candles">
+                    <div class="c"><b class="fl"></b></div>
+                    <div class="c"><b class="fl"></b></div>
+                    <div class="c"><b class="fl"></b></div>
+                </div>
+                <div class="t t3"></div>
+                <div class="t t2"></div>
+                <div class="t t1"></div>
+                <div class="plate"></div>
+            </div>
+            <button class="cta" id="blow">Make a Wish &amp; Blow the Candles</button>
+            <div class="final" id="final">
+                <p class="script">Happy Birthday, Thangameyy!🫂</p>
+                <h2>Keep Shining, Keep Smiling, LYSM!</h2>
+            </div>
+        </section>
+
+    </main>
+
+    <nav id="nav">
+        <button id="back" aria-label="Back">‹ Back</button>
+        <div id="dots"></div>
+        <button id="next" aria-label="Next">Next ›</button>
+    </nav>
+    <script src="script.js"></script>
+</body>
+
+</html>
